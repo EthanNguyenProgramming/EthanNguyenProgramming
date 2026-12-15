@@ -33,9 +33,10 @@ I am a high school junior currently enrolled at Milton High School! I love techn
 - Researching 3D printers
 - designing my own UAV ✈️ (kind of like a predator drone)
 
-## Future Projects 👷
+## Future Projects and Plans 👷
 - Personal website
 - An app (still coming up for an idea)
+- Learning and getting a certificate for the programming language Ruby💎
 
 ## Contacts 📞
 Email 📫 | ethannprogramming@gmail.com\
