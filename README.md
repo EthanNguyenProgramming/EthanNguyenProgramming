@@ -27,7 +27,7 @@ I am a high school junior currently enrolled at Milton High School! I love techn
 - AP Physics 1 (on going) :atom:
 
 ## What I Am Currently Doing 🤓
-- Working on acquiring the FreeCodeCamp.org Python certificate (80.4%) 🐍
+- Working on acquiring the FreeCodeCamp.org Python certificate (82.96%) 🐍
 - Working on getting the Microsoft C# Fundamentals certificate (~20%)
 - Setting up my own personal website 🧭
 - Researching 3D printers
