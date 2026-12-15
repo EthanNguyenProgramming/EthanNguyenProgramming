@@ -2,7 +2,7 @@
 
 ## About Me 😄
 Pronouns - He/Him\
-BDay - February 24th 🎂\
+BDay - February 24th, 2010 🎂\
 Nationality - Vietnamese :vietnam:\
 Interests:
 - Video Games 🎮
